@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="tr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Anasayfa</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        <link rel="stylesheet" href="style.css">
+        <style>
+            @media (max-width: 400px) {
+                .navbar-brand img{
+                    height: 32px;
+                }
+            }
+        </style>
+    </head>
+    <body>
+
+        <!-- 1. Bölüm Menü Alanı -->
+        <nav class="navbar navbar-expand-lg bg-white">
+            <div class="container">
+                <a class="navbar-brand">
+                    <img src="smile_group_logo.webp" alt="Firma logomuz" height="50">
+                </a>
+
+                <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="mainNavbar">
+                    <ul class="navbar-nav ms-auto text-center">
+                        <li>
+                            <a class="nav-link active" href="index.html">Anasayfa</a>
+                        </li>
+
+                        <li>
+                            <a class="nav-link" href="hakkimizda.html">Hakkımızda</a>
+                        </li>
+
+                        <li>
+                            <a class="nav-link" href="hekimler.html">Hekimler</a>
+                        </li>
+
+                        <li>
+                            <a class="nav-link" href="hizmetler.html">Hizmetler</a>
+                        </li>
+
+                        <li>
+                            <a class="nav-link" href="iletisim.html">İletişim</a>
+                        </li>
+
+                        <li>
+                            <a class="btn btn-info" href="https://www.whatsapp.com/?lang=tr">Randevu Al</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+        <!-- 2. Bölüm Tanıtım Alanı -->
+        <div class="tanitim_alani">
+            <img src="dis_klinigi_resim_1.jpg" alt="resim1">
+        </div>
+
+        <!-- 3. Bölüm Klinik Hakkında Kısa Bilgi -->
+        <div class="klinik_hakkinda">
+            <div class="klinik_hakkinda_icerik">
+                <img src="kadikoy-dis-klinigi-8.png" alt="Diş kliniğimizdeki bir makina">
+
+                <div>
+                    <h2>Kliniğimiz Hakkında</h2>
+
+                    <p>Kliniğimiz, modern diş hekimliği uygulamalarını en güncel teknolojilerle birleştiren bir merkezdir. 
+                        Hastalarımıza konforlu ve güvenli bir tedavi ortamı sunmayı amaçlıyoruz. Alanında uzman diş hekimlerimiz, 
+                        her hastaya özel tedavi planları hazırlayarak en iyi sonuçları elde etmeye çalışır. Ayrıca, kliniğimizde kullanılan 
+                        dijital sistemler sayesinde randevu yönetimi ve tedavi takibi hızlı ve düzenli bir şekilde yapılmaktadır. Bu sayede, 
+                        hem hastalarımızın memnuniyeti hem de tedavi süreçlerinin etkinliği sürekli olarak artmaktadır.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 4. Bölüm Hekim Tanıtımı -->
+        <div class="container my-5 text-center">
+            <h1 class="mb-5">Hekimlerimiz</h1>
+
+            <div class="row justify-content-center">
+
+                <!-- Hekim 1 -->
+                 <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card shadow h-100">
+                        <img src="hekim1.webp" alt="Dt. Ali Yılmaz" class="card-img-top">
+
+                        <div class="card-body">
+                            <h3 class="card-title">Dt. Ali Yılmaz</h3>
+
+                            <p class="card-text text-muted">Kurucu diş hekimi</p>
+                        </div>
+                    </div>
+                 </div>
+                <!-- Hekim 2 -->
+                 <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card shadow h-100">
+                        <img src="hekim2.webp" alt="Dt. Elif Kaya" class="card-img-top">
+
+                        <div class="card-body">
+                            <h3 class="card-title">Dt. Elif Kaya</h3>
+
+                            <p class="card-text text-muted">Diş hekimi</p>
+                        </div>
+                    </div>
+                 </div>
+                <!-- Hekim 3 (Mobilde gizli olacak) -->
+                 <div class="col-12 col-sm-6 col-md-4 col-lg-3 d-none d-md-block">
+                    <div class="card shadow h-100">
+                        <img src="hekim3.webp" alt="Dt. Mert Aydın" class="card-img-top">
+
+                        <div class="card-body">
+                            <h3 class="card-title">Dt. Mert Aydın</h3>
+
+                            <p class="card-text text-muted">Diş hekimi</p>
+                        </div>
+                    </div>
+                 </div>
+                <!-- Hekim 4 (Mobilde gizli olacak) -->
+                 <div class="col-12 col-sm-6 col-md-4 col-lg-3 d-none d-lg-block">
+                    <div class="card shadow h-100">
+                        <img src="hekim4.webp" alt="Dt. Asya Kaya" class="card-img-top">
+
+                        <div class="card-body">
+                            <h3 class="card-title">Dt. Asya Kaya</h3>
+
+                            <p class="card-text text-muted">Diş hekimi</p>
+                        </div>
+                    </div>
+                 </div>
+                <!-- Hekim Detay Butonu-->
+                 <div class="text-center mt-4">
+                    <a href="hekimler.html" class="btn btn-primary mt-3">Detaylı İnceleyin</a>
+                 </div>
+            </div>
+        </div>
+
+        <!-- 5. Bölüm Hizmet Tanıtımı -->
+         <div class="hizmet_tanitimi">
+            <h1 class="anasayfa-hizmet-baslik">Diş Kliniğimiz Neler Yapıyor?</h1>
+
+            <div class="hizmetler">
+                <div class="hizmet_kart">
+                    <img src="hizmet_tanitim1.webp" alt="Gülüş Tasarımı">
+                    <h3>Gülüş Tasarımı</h3>
+                    <p>Tedavi hakkında detaylı bilgi almak için hizmet sayfasını inceleyebilirsiniz</p>
+                </div>
+
+                <div class="hizmet_kart">
+                    <img src="hizmet_tanitim2.webp" alt="Diş Beyazlatma">
+                    <h3>Diş Beyazlatma</h3>
+                    <p>Tedavi hakkında detaylı bilgi almak için hizmet sayfasını inceleyebilirsiniz</p>
+                </div>
+
+                <div class="hizmet_kart">
+                    <img src="hizmet_tanitim3.webp" alt="İmplant Tedavisi">
+                    <h3>İmplant Tedavisi</h3>
+                    <p>Tedavi hakkında detaylı bilgi almak için hizmet sayfasını inceleyebilirsiniz</p>
+                </div>
+            </div>
+         </div>
+
+         <!-- 6. Bölüm Footer (Alt Bilgi) Alanı -->
+
+         <footer>
+            <div class="footer_logo">
+                <img src="smile_group_logo.webp" alt="">
+            </div>
+
+            <div class="footer_sosyal_medya_linkleri">
+                <a href="https://www.instagram.com/">
+                    <img src="insta_icon.png" alt="İnstagram">
+                </a>
+
+                <a href="https://www.facebook.com/?locale=tr_TR">
+                    <img src="face_icon.png" alt="Facebook">
+                </a>
+
+                <a href="https://www.youtube.com/?app=desktop&hl=tr">
+                    <img src="youtube_icon.png" alt="Youtube">
+                </a>
+            </div>
+
+            <span class="footer_telif_yazisi">
+                Paksoy Bilişim © Tüm Hakları Saklıdır
+            </span>
+         </footer>
+    </body>
+</html>

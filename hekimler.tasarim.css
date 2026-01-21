@@ -1,0 +1,52 @@
+body{
+    background-color: #f2f2f2;
+}
+
+.col-12 :hover{
+    background-color: rgb(160, 160, 160);
+    transition: all 0.5s ease;
+}
+
+footer {
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+    background-image: url(background_img_black_marble.jpg!w700wp);
+}
+
+.footer_logo img {
+    max-width: 150px;
+    margin-bottom: 20px;
+    background-color: white;
+    padding: 5px 5px;
+    border-radius: 5% 5% 5% 5%;
+}
+
+.footer_sosyal_medya_linkleri {
+    display: flex;
+    justify-content: center;
+}
+
+.footer_sosyal_medya_linkleri a {
+    width: 60px;
+    height: 60px;
+    background-color: black;
+    border-radius: 50%;
+}
+
+.footer_sosyal_medya_linkleri img {
+    width: 20px;
+    height: 20px;
+} 
+
+.footer_telif_yazisi{
+    background-color: black;
+}
+
+/* 320px Responsive menü sorunu çözümü */
+
+@media (max-width: 400px) {
+                .navbar-brand img{
+                    height: 32px;
+                }
+            }
